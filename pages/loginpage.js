@@ -9,7 +9,8 @@ export default class loginpage{
     this.errorbutton = page.locator('[data-test="error"]')
     
   }
-  
+
+
 async logintoapp () {
   await this.username.fill('standard_user');
   await this.password.fill('secret_sauce' );
