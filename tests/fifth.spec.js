@@ -10,7 +10,7 @@ test('test', async ({ page }) => {
   const logs= new loginpage(page)
   await logs.logintoapp()
   const home  = new homepage(page)
-  await home.addcartbottun1.click()
+  await home.addcartbutoons[4].click()
   await home.gotocart()
   const carts = new cart(page)
   await carts.checkout()
